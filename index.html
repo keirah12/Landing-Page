@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keirah Julian T. Murillo | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">KEIRAH<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="image-carrousel" id="home">
+
+        <div class="image-carrousel-slides">
+            <div class="image-carrousel-slide active"
+                style="background-image: url('https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1600')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600')">
+            </div>
+        </div>
+
+        <div class="image-carrousel-overlay"></div>
+
+        <div class="image-carrousel-content">
+            <h3>Hi there, I'm</h3>
+            <h1>Keirah Julian T. Murillo</h1>
+            <h2>BSCS Student &amp; Aspiring Developer</h2>
+
+            <p>
+                Welcome to my little corner of the web! I'm a computer science student
+                who enjoys exploring technology, learning how websites work, and
+                turning creative ideas into simple digital experiences.
+            </p>
+
+            <div class="image-carrousel-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn outline">Say Hello</a>
+            </div>
+        </div>
+
+        <div class="image-carrousel-image">
+            <img src="images/profile.png" alt="Keirah profile portrait">
+        </div>
+
+        <button class="image-carrousel-prev" id="previousImage">
+            &#10094;
+        </button>
+
+        <button class="image-carrousel-next" id="nextImage">
+            &#10095;
+        </button>
+
+        <div class="image-carrousel-dots">
+            <button class="image-carrousel-dot active" data-slide="0"></button>
+            <button class="image-carrousel-dot" data-slide="1"></button>
+            <button class="image-carrousel-dot" data-slide="2"></button>
+        </div>
+
+    </section>
+
+    <section class="section about" id="about">
+
+        <h2 class="section-title">A Little About Me</h2>
+
+        <div class="about-content">
+
+            <img src="images/profile.png" alt="Keirah Murillo">
+
+            <div class="about-text">
+                <h3>I'm Keirah Murillo</h3>
+
+                <p>
+                    I am a Bachelor of Science in Computer Science student who is
+                    interested in web development, programming, and creative design.
+                </p>
+
+                <p>
+                    I like discovering new things, practicing what I learn, and
+                    building websites that are clear, useful, and pleasant to explore.
+                </p>
+
+                <p>
+                    I am still growing as a developer, and I look forward to gaining
+                    more experience one project at a time.
+                </p>
+
+                <a href="#contact" class="btn">Get In Touch</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section skills" id="skills">
+
+        <h2 class="section-title">What I'm Learning</h2>
+
+        <p class="description">
+            A few of the skills and tools I am currently practicing.
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <span>🌐</span>
+                <h3>HTML</h3>
+                <p>Building page structure</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🎨</span>
+                <h3>CSS</h3>
+                <p>Creating layouts and styles</p>
+            </div>
+
+            <div class="skill-card">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
+                <p>Adding interactive features</p>
+            </div>
+
+            <div class="skill-card">
+                <span>📱</span>
+                <h3>Responsive Design</h3>
+                <p>Making pages fit different screens</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">Things I've Worked On</h2>
+
+        <p class="description">
+            Here are a few examples of the kinds of projects I enjoy creating.
+        </p>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="images/photo1.jpg"
+                    alt="Website displayed on a computer">
+
+                <div class="project-info">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A personal website that introduces me and presents my interests and skills.
+                    </p>
+                    <span>HTML • CSS • JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="images/photo2.jpg"
+                    alt="Laptop on a work desk">
+
+                <div class="project-info">
+                    <h3>Landing Page</h3>
+                    <p>
+                        A simple webpage concept with organized sections and easy navigation.
+                    </p>
+                    <span>HTML • CSS</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="images/photo3.jpg"
+                    alt="People collaborating on a project">
+
+                <div class="project-info">
+                    <h3>Creative Web Concept</h3>
+                    <p>
+                        A sample design focused on presenting information in a clean and engaging way.
+                    </p>
+                    <span>Web Design • UI Concepts</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p class="description">
+            Have something to ask or share? Leave me a message below.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="name"
+                placeholder="Your name" required>
+
+            <input type="email" id="email"
+                placeholder="Your email address" required>
+
+            <textarea id="message"
+                placeholder="Write your message here..."
+                rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <h3>KEIRAH<span>.</span></h3>
+
+        <p>
+            © 2026 Keirah Julian T. Murillo. Made with care.
+        </p>
+
+        <a href="#home">Return to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
